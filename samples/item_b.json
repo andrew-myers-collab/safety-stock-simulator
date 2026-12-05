@@ -1,0 +1,31 @@
+{
+  "item": "DEMO-1002",
+  "days": 365,
+  "warmup_days": 30,
+  "runs": 100,
+  "seed": 7,
+  "mode": "backorder",
+  "initial_on_hand": 40,
+  "demand": {
+    "dist": "poisson",
+    "mean": 4
+  },
+  "lead_time": {
+    "dist": "empirical",
+    "values": [
+      3,
+      3,
+      4,
+      5,
+      9
+    ]
+  },
+  "policies": [
+    {
+      "name": "SQ-CROSS",
+      "type": "sQ",
+      "reorder_point": 30,
+      "order_qty": 12
+    }
+  ]
+}

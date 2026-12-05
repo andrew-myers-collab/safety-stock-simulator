@@ -1,0 +1,166 @@
+{
+  "policies": [
+    {
+      "flags": [],
+      "metrics": {
+        "avg_backorder": {
+          "half_width": 0.107565,
+          "mean": 3.117403
+        },
+        "avg_on_hand": {
+          "half_width": 0.653136,
+          "mean": 83.848448
+        },
+        "csl": {
+          "half_width": 0.012064,
+          "mean": 0.408643,
+          "n_runs_with_orders": 200
+        },
+        "fill_rate": {
+          "half_width": 0.002731,
+          "mean": 0.905326
+        },
+        "orders_per_year": {
+          "half_width": 0.098759,
+          "mean": 36.630746
+        },
+        "ready_rate": {
+          "half_width": 0.003124,
+          "mean": 0.877851
+        },
+        "stockout_days": {
+          "half_width": 1.046617,
+          "mean": 40.92
+        }
+      },
+      "name": "ROP-LOW",
+      "params": {
+        "order_qty": 200,
+        "reorder_point": 100
+      },
+      "type": "sQ"
+    },
+    {
+      "flags": [],
+      "metrics": {
+        "avg_backorder": {
+          "half_width": 0.004162,
+          "mean": 0.017209
+        },
+        "avg_on_hand": {
+          "half_width": 0.740604,
+          "mean": 153.727358
+        },
+        "csl": {
+          "half_width": 0.003196,
+          "mean": 0.980428,
+          "n_runs_with_orders": 200
+        },
+        "fill_rate": {
+          "half_width": 0.000189,
+          "mean": 0.999175
+        },
+        "orders_per_year": {
+          "half_width": 0.106698,
+          "mean": 36.374701
+        },
+        "ready_rate": {
+          "half_width": 0.000344,
+          "mean": 0.99797
+        },
+        "stockout_days": {
+          "half_width": 0.115212,
+          "mean": 0.68
+        }
+      },
+      "name": "ROP-CALC",
+      "params": {
+        "order_qty": 200,
+        "reorder_point": 173
+      },
+      "type": "sQ"
+    },
+    {
+      "flags": [],
+      "metrics": {
+        "avg_backorder": {
+          "half_width": 0.00184,
+          "mean": 0.002821
+        },
+        "avg_on_hand": {
+          "half_width": 0.663828,
+          "mean": 150.253328
+        },
+        "csl": {
+          "half_width": 0.002116,
+          "mean": 0.994543,
+          "n_runs_with_orders": 200
+        },
+        "fill_rate": {
+          "half_width": 8.7e-05,
+          "mean": 0.999864
+        },
+        "orders_per_year": {
+          "half_width": 0.0,
+          "mean": 52.298507
+        },
+        "ready_rate": {
+          "half_width": 0.000164,
+          "mean": 0.999597
+        },
+        "stockout_days": {
+          "half_width": 0.055013,
+          "mean": 0.135
+        }
+      },
+      "name": "RS-7",
+      "params": {
+        "order_up_to": 330,
+        "review_days": 7
+      },
+      "type": "RS"
+    },
+    {
+      "flags": [],
+      "metrics": {
+        "avg_backorder": {
+          "half_width": 0.055078,
+          "mean": 1.21909
+        },
+        "avg_on_hand": {
+          "half_width": 0.694443,
+          "mean": 107.127045
+        },
+        "csl": {
+          "half_width": 0.0114,
+          "mean": 0.614921,
+          "n_runs_with_orders": 200
+        },
+        "fill_rate": {
+          "half_width": 0.001647,
+          "mean": 0.956458
+        },
+        "orders_per_year": {
+          "half_width": 0.096337,
+          "mean": 34.871119
+        },
+        "ready_rate": {
+          "half_width": 0.002035,
+          "mean": 0.939015
+        },
+        "stockout_days": {
+          "half_width": 0.681732,
+          "mean": 20.43
+        }
+      },
+      "name": "SS-MINMAX",
+      "params": {
+        "order_up_to": 320,
+        "reorder_point": 120
+      },
+      "type": "sS"
+    }
+  ],
+  "runs": 200,
+  "seed": 2026
+}

@@ -1,0 +1,23 @@
+{
+  "item": "DEMO-1004",
+  "days": 365,
+  "warmup_days": 30,
+  "runs": 0,
+  "seed": 1,
+  "dmand": {
+    "dist": "fixed",
+    "value": 10
+  },
+  "lead_time": {
+    "dist": "fixed",
+    "days": 5
+  },
+  "policies": [
+    {
+      "name": "P1",
+      "type": "sQ",
+      "reorder_point": 20,
+      "order_qty": 30
+    }
+  ]
+}

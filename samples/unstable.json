@@ -1,0 +1,26 @@
+{
+  "item": "DEMO-1003",
+  "days": 365,
+  "warmup_days": 30,
+  "runs": 50,
+  "seed": 11,
+  "mode": "backorder",
+  "initial_on_hand": 100,
+  "demand": {
+    "dist": "normal",
+    "mean": 20,
+    "sd": 6
+  },
+  "lead_time": {
+    "dist": "fixed",
+    "days": 14
+  },
+  "policies": [
+    {
+      "name": "RS-LOW",
+      "type": "RS",
+      "review_days": 7,
+      "order_up_to": 50
+    }
+  ]
+}
