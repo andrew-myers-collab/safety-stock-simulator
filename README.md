@@ -1,5 +1,7 @@
 # safety-stock-simulator
 
+[![ci](https://github.com/andrew-myers-collab/safety-stock-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/safety-stock-simulator/actions/workflows/ci.yml)
+
 One textbook formula often sets safety stock. It assumes normal demand and a fixed lead time, so a planner does not see the service level and the stock a policy really gives. This tool runs a seeded Monte Carlo simulation of reorder point and periodic review policies. It uses random daily demand and random lead time. It reports service level against average stock for each policy. It does not find an optimal or a cost-minimal policy.
 
 ## Quick start
